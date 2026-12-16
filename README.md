@@ -110,3 +110,6 @@ middleware.ts
 3. “In venue” means no exit time yet.
 4. Comparison % is today vs yesterday for the same metric.
 5. Sim/user-create style endpoints return 403 for these test accounts and are not in the UI.
+
+
+
