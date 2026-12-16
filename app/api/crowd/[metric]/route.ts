@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server'
 import { forwardCrowdApi, isSameOriginRequest } from '@/lib/crowd-api'
 
+export const maxDuration = 60
+
 const ENDPOINTS: Record<string, string> = {
   dwell: '/api/analytics/dwell',
   footfall: '/api/analytics/footfall',
