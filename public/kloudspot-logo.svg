@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 36" fill="none">
+  <path d="M10 8c8-8 22-8 30 0 4 4 6 9 6 14s-2 10-6 14c-8 8-22 8-30 0-4-4-6-9-6-14s2-10 6-14z" fill="#3db8a9"/>
+  <path d="M18 12c5-4 13-4 18 0 2.5 2.4 3.8 5.4 3.8 8.5S38.5 24.6 36 27c-5 4-13 4-18 0-2.5-2.4-3.8-5.4-3.8-8.5S15.5 14.4 18 12z" fill="#1a4f4a"/>
+  <circle cx="27" cy="20.5" r="4.5" fill="#fff"/>
+  <text x="48" y="25" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">kloudspot</text>
+</svg>
