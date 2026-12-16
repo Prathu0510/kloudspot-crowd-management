@@ -4,6 +4,9 @@ Next.js frontend for Kloudspot’s crowd analytics staging APIs. Shows today’s
 
 The browser talks only to our own `/api` routes (BFF). Auth uses an httpOnly cookie; analytics are proxied to staging.
 
+**Live Deployment:** [https://kloudspot-crowd-management-henna.vercel.app/](https://kloudspot-crowd-management-henna.vercel.app/)
+**Source Repository:** [https://github.com/Prathu0510/kloudspot-crowd-management](https://github.com/Prathu0510/kloudspot-crowd-management)
+
 ## Quick start
 
 ```bash
